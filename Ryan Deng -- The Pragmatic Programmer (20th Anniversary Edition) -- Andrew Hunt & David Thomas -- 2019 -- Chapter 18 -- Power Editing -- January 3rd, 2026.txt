@@ -1,0 +1,4 @@
+Ryan Deng -- The Pragmatic Programmer (20th Anniversary Edition) -- Andrew Hunt & David Thomas -- 2019 -- Chapter 18 -- Power Editing -- January 3rd, 2026
+
+- "You need to be able to manipulate text as effortlessly as possible, because text is the basic raw material of programming."
+- "No, the major gain is that by becoming fluent, you no longer have to think about the mechanics of editing."

@@ -1,0 +1,4 @@
+Ryan Deng -- The Pragmatic Programmer (20th Anniversary Edition) -- Andrew Hunt & David Thomas -- 2019 -- Chapter 19 -- Version Control -- January 3rd, 2026
+
+- "Well, that's one of the many benefits of using a version control system (VCS): it's a giant undo key--a project-wide time machine that can return you to those halcyon days of last week, when the code actually compiled and ran."
+- "This kind of information is invaluable for bug-tracking, audit, performance, and quality purposes."
